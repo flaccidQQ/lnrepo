@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://raw.githubusercontent.com/flaccidQQ/lnrepo/main",
+  "toolchain": {
+    "repo": "https://github.com/LNReader/lnreader-plugins.git",
+    "ref": "9be1056ce95d86eb67726e4ed9cdaf34425afee1"
+  }
+}

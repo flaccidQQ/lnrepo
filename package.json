@@ -1,0 +1,12 @@
+{
+  "name": "lnreader-abertoverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LNReader plugin repository for AbertoVerse (abertoverse.com)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "license": "MIT"
+}

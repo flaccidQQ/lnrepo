@@ -1,0 +1,11 @@
+[
+  {
+    "id": "abertoverse",
+    "name": "AbertoVerse",
+    "site": "https://abertoverse.com/",
+    "lang": "English",
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/flaccidQQ/lnrepo/main/dist/plugins/english/abertoverse.js",
+    "iconUrl": "https://raw.githubusercontent.com/flaccidQQ/lnrepo/main/dist/static/src/en/abertoverse/icon.png"
+  }
+]
